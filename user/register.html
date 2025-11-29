@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register - Sugar Wholesale</title>
+  <link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <div class="logo">Sugar Wholesale</div>
+  </div>
+</header>
+
+<main class="register-container">
+  <div class="register-box">
+    <h2>Register</h2>
+    <form id="registerForm" method="POST" action="../auth.php">
+      <input type="hidden" name="action" value="user_register">
+      <input type="text" name="username" placeholder="Username" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <input type="password" name="confirm_password" placeholder="Confirm Password" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <button type="submit">Register</button>
+    </form>
+    <p style="margin-top:10px;">Already have an account? <a href="login.html">Login</a></p>
+    <p style="margin-top:5px;"><a href="../welcome.php">← Back to Welcome</a></p>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 Sugar Wholesale. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
